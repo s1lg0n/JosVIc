@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos | Cerveza JosVic</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">🍺 JosVic 🍺</div>
+    <nav>
+        <a href="cer.html">Inicio</a>
+        <a href="carrito.html">Carrito 🛒</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Nuestras Cervezas</h1>
+    <p>Explora nuestra variedad de cervezas artesanales con calidad premium.</p>
+</section>
+
+<section class="products">
+
+    <div class="product-card">
+        <img src="img/rubia.jpg" alt="Rubia Clásica">
+        <h3>Rubia Clásica</h3>
+        <p>Tipo: Lager</p>
+        <p>Alcohol: 4.5%</p>
+        <p>Suave, refrescante y equilibrada.</p>
+        <p class="price">$45 MXN</p>
+
+        <button class="buy-button"
+            onclick="agregarAlCarrito('Rubia Clásica',45)">
+            Comprar
+        </button>
+    </div>
+
+    <div class="product-card">
+        <img src="img/producto2.jpg" alt="Ámbar Intensa">
+        <h3>Ámbar Intensa</h3>
+        <p>Tipo: Amber Ale</p>
+        <p>Alcohol: 5.8%</p>
+        <p>Notas caramelizadas con un toque fuerte.</p>
+        <p class="price">$55 MXN</p>
+
+        <button class="buy-button"
+            onclick="agregarAlCarrito('Ámbar Intensa',55)">
+            Comprar
+        </button>
+    </div>
+
+    <div class="product-card">
+        <img src="img/producto1.jpg" alt="Negra Premium">
+        <h3>Negra Premium</h3>
+        <p>Tipo: Stout</p>
+        <p>Alcohol: 6.2%</p>
+        <p>Sabor profundo con notas de café y chocolate.</p>
+        <p class="price">$60 MXN</p>
+
+        <button class="buy-button"
+            onclick="agregarAlCarrito('Negra Premium',60)">
+            Comprar
+        </button>
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 Cerveza JosVic | Todos los derechos reservados</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

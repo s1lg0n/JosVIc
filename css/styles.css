@@ -1,0 +1,152 @@
+/* RESET */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+/* BODY */
+
+body{
+    background-color:#f5f5f5;
+    color:#333;
+}
+
+/* HEADER */
+
+header{
+    background-color:#111;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 30px;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+}
+
+nav a:hover{
+    color:#f4c542;
+}
+
+/* HERO */
+
+.hero{
+    height:80vh;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.5),
+    rgba(0,0,0,0.5)),
+    url("../img/LogoOriginal.jpeg");
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+    color:white;
+}
+
+.hero h1{
+    font-size:60px;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:20px;
+    margin-bottom:20px;
+}
+
+/* BUTTON */
+
+button{
+    padding:12px 25px;
+    border:none;
+    border-radius:8px;
+    background:#f4c542;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#ddb131;
+}
+
+/* ABOUT */
+
+.about{
+    padding:50px;
+    text-align:center;
+}
+
+/* PRODUCTS */
+
+.products{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    padding:40px;
+}
+
+.product-card{
+    width:280px;
+    background:white;
+    border-radius:10px;
+    padding:20px;
+    box-shadow:0 4px 8px rgba(0,0,0,0.2);
+    text-align:center;
+}
+
+.product-card img{
+    width:100%;
+    border-radius:10px;
+}
+
+.price{
+    font-size:22px;
+    color:#d35400;
+    font-weight:bold;
+}
+
+/* CART */
+
+.cart-container{
+    max-width:700px;
+    margin:40px auto;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+}
+
+.cart-item{
+    display:flex;
+    justify-content:space-between;
+    border-bottom:1px solid #ccc;
+    padding:10px 0;
+}
+
+/* FOOTER */
+
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
